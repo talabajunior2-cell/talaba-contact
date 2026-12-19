@@ -45,6 +45,9 @@ footer{text-align:center;font-size:13px;color:var(--sub);margin-top:28px}
 <h2>Talaba Junior</h2>
 <div id="junior"></div>
 
+<h2>YouTube</h2>
+<div id="yt"></div>
+
 <h2>Talaba</h2>
 <div id="talaba"></div>
 
@@ -56,10 +59,12 @@ const I={
 wa:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>',
 fb:'<svg viewBox="0 0 24 24"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.5 2 10.5 3.4 10.5 5.9V8H8v3h2.5v11H14V11h2.6l.4-3z"/></svg>',
 ig:'<svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.7.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.3 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.3-3.9 4-4 1-.1 1.3-.1 4-.1z"/></svg>',
+yt:'<svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.8 3.1z"/></svg>',
 tt:'<svg viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2-2.8V9.2a6.2 6.2 0 1 0 5.3 6.2V8.6a7.6 7.6 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4z"/></svg>'};
-const C={wa:'#25d366',fb:'#1877f2',ig:'#d6249f',tt:'#111111'};
+const C={wa:'#25d366',fb:'#1877f2',ig:'#d6249f',tt:'#111111',yt:'#ff0000'};
 const L={
 wa:[['wa','WhatsApp','24 081 159','https://wa.me/21624081159']],
+yt:[['yt','YouTube','@talabatn','https://www.youtube.com/@talabatn']],
 talaba:[['fb','Facebook','Talaba Tunisie','https://www.facebook.com/talabatunisie'],['ig','Instagram','@talaba_tn_','https://www.instagram.com/talaba_tn_/']],
 junior:[['fb','Facebook','Talaba Junior','https://www.facebook.com/Talaba.Junior.tn'],['ig','Instagram','@talaba_junior','https://www.instagram.com/talaba_junior/'],['tt','TikTok','@talaba.junior','https://www.tiktok.com/@talaba.junior']]};
 for(const k in L)document.getElementById(k).innerHTML=L[k].map(([i,t,s,u])=>`<a class="l" href="${u}"><span class="ic" style="background:${C[i]}">${I[i]}</span><span><b>${t}</b><span class="s">${s}</span></span></a>`).join('');
